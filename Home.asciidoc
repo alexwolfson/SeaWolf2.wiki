@@ -1,2 +1,3 @@
+image::https://github.com/alexwolfson/SeaWolf2/blob/TabVersion/assets/img/SeaWolf.png[Logo]
 # Welcome to the SeaWolf2 wiki!
-
+* https://github.com/alexwolfson/SeaWolf2/wiki/History[History]
