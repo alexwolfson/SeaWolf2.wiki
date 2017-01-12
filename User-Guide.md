@@ -10,6 +10,7 @@ Bluetooth low energy Heart Rate monitors (HRM) support is tested on Android plat
 ###Apnea Walk
 ##Demo mode/Real HRM
 ##Running the session
+**Graph support pinching gesture for changing the scale swapping for moving the graph**
 ![Run Tab](https://github.com/alexwolfson/SeaWolf2/blob/master/Documentation/SeawolfRun.png)
 ##Browsing old sessions
 ##Sending receiving session using Email
